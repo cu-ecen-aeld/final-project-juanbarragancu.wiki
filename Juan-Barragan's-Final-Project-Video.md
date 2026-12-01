@@ -1,4 +1,4 @@
-##Overview
+## Overview
 
 This page provide's an overview of Juan Barragan contribution to the AESD Final Project
 ##Video Outline
@@ -11,7 +11,7 @@ The video demonstrates:
     The daemon program writing logs from bootup
     The command line interface interacting with the daemon program.
 
-##Challenges
+## Challenges
 
 My most difficult challenges when implementing this project were:
 
@@ -25,7 +25,7 @@ learn how to get my pi to recognize my sensor. This was done by creating an over
 due to us already implementing a driver in class, but figuring out the I2C communication code took some
 time, reading the kernel documentation, and plenty of testing.
 
-##Lessons Learned
+## Lessons Learned
 
 The most important topics I learned from this project were:
 
