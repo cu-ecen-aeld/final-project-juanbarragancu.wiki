@@ -1,6 +1,7 @@
 ## Overview
 
 This page provide's an overview of Juan Barragan contribution to the AESD Final Project
+
 ##Video Outline
 
 See [Environmental Logger App](https://drive.google.com/file/d/1u6Wi0OIvE2kSUmdDPYbgWPmzvOMKKILp/view?usp=sharing)
